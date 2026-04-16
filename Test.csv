@@ -1,0 +1,200 @@
+ID,Age,Employment Type,GraduateOrNot,AnnualIncome,FamilyMembers,ChronicDiseases,FrequentFlyer,EverTravelledAbroad
+0,31,Government Sector,Yes,400000,6,1,No,No
+1,31,Private Sector/Self Employed,Yes,1250000,7,0,No,No
+2,34,Private Sector/Self Employed,Yes,500000,4,1,No,No
+3,28,Private Sector/Self Employed,Yes,700000,3,1,No,No
+4,28,Private Sector/Self Employed,Yes,700000,8,1,Yes,No
+5,25,Private Sector/Self Employed,No,1150000,4,0,No,No
+6,31,Government Sector,Yes,1300000,4,0,No,No
+7,31,Private Sector/Self Employed,Yes,1350000,3,0,Yes,Yes
+8,28,Private Sector/Self Employed,Yes,1450000,6,1,Yes,Yes
+9,33,Government Sector,Yes,800000,3,0,Yes,No
+10,31,Government Sector,Yes,400000,9,1,No,No
+11,26,Private Sector/Self Employed,Yes,1400000,5,0,Yes,Yes
+12,32,Government Sector,Yes,850000,6,0,No,No
+13,31,Government Sector,Yes,1500000,6,0,Yes,Yes
+14,31,Government Sector,Yes,400000,3,0,No,No
+15,34,Private Sector/Self Employed,Yes,700000,7,0,No,No
+16,28,Private Sector/Self Employed,Yes,1150000,4,1,No,No
+17,28,Private Sector/Self Employed,Yes,800000,7,0,No,No
+18,29,Private Sector/Self Employed,Yes,1050000,5,1,No,No
+19,34,Private Sector/Self Employed,Yes,1500000,2,0,Yes,Yes
+20,28,Private Sector/Self Employed,Yes,1150000,6,0,Yes,No
+21,29,Private Sector/Self Employed,Yes,350000,3,0,No,No
+22,31,Private Sector/Self Employed,Yes,1100000,4,0,No,No
+23,28,Government Sector,Yes,600000,9,0,No,No
+24,31,Government Sector,Yes,1500000,7,0,Yes,Yes
+25,35,Private Sector/Self Employed,No,800000,4,0,No,Yes
+26,34,Private Sector/Self Employed,No,1300000,6,0,Yes,No
+27,28,Private Sector/Self Employed,Yes,1250000,2,0,Yes,No
+28,26,Private Sector/Self Employed,Yes,600000,4,0,Yes,No
+29,31,Private Sector/Self Employed,Yes,900000,3,0,No,No
+30,30,Private Sector/Self Employed,No,550000,6,0,Yes,Yes
+31,31,Government Sector,No,300000,4,0,No,No
+32,25,Government Sector,Yes,750000,4,0,No,No
+33,32,Government Sector,Yes,850000,3,0,No,No
+34,28,Private Sector/Self Employed,Yes,800000,9,0,No,No
+35,33,Private Sector/Self Employed,Yes,1400000,4,0,Yes,Yes
+36,31,Government Sector,No,300000,9,1,No,No
+37,34,Private Sector/Self Employed,Yes,700000,4,0,No,No
+38,34,Government Sector,Yes,1100000,2,0,No,No
+39,33,Private Sector/Self Employed,Yes,1500000,5,1,Yes,Yes
+40,25,Private Sector/Self Employed,Yes,1400000,3,1,Yes,Yes
+41,33,Private Sector/Self Employed,Yes,550000,5,0,No,No
+42,26,Private Sector/Self Employed,Yes,1500000,2,1,Yes,Yes
+43,28,Private Sector/Self Employed,Yes,1200000,4,0,Yes,No
+44,25,Private Sector/Self Employed,Yes,1400000,7,0,No,Yes
+45,34,Private Sector/Self Employed,No,1400000,5,1,No,Yes
+46,25,Private Sector/Self Employed,Yes,1400000,4,0,No,Yes
+47,35,Government Sector,Yes,1100000,5,0,No,No
+48,28,Private Sector/Self Employed,Yes,600000,3,0,No,No
+49,31,Private Sector/Self Employed,Yes,1350000,3,0,No,Yes
+50,31,Private Sector/Self Employed,Yes,1250000,3,1,No,No
+51,29,Private Sector/Self Employed,Yes,1050000,3,0,No,No
+52,31,Private Sector/Self Employed,Yes,1250000,4,0,No,Yes
+53,28,Government Sector,Yes,300000,2,0,No,No
+54,29,Private Sector/Self Employed,Yes,1200000,7,0,No,No
+55,26,Private Sector/Self Employed,Yes,750000,5,0,No,No
+56,28,Private Sector/Self Employed,Yes,550000,3,0,No,No
+57,34,Private Sector/Self Employed,Yes,1000000,6,0,No,No
+58,33,Private Sector/Self Employed,Yes,1400000,6,0,Yes,Yes
+59,33,Private Sector/Self Employed,Yes,1400000,9,0,Yes,Yes
+60,31,Private Sector/Self Employed,Yes,1250000,4,0,Yes,Yes
+61,32,Government Sector,Yes,800000,3,0,Yes,No
+62,28,Private Sector/Self Employed,Yes,800000,4,0,Yes,No
+63,27,Government Sector,Yes,500000,2,0,No,No
+64,30,Private Sector/Self Employed,No,1450000,9,0,Yes,Yes
+65,26,Private Sector/Self Employed,Yes,600000,5,1,No,No
+66,30,Private Sector/Self Employed,No,800000,6,0,Yes,No
+67,34,Private Sector/Self Employed,Yes,1500000,3,0,Yes,Yes
+68,29,Private Sector/Self Employed,Yes,350000,4,0,No,No
+69,31,Government Sector,No,300000,4,0,No,No
+70,34,Government Sector,Yes,1300000,4,0,No,No
+71,28,Private Sector/Self Employed,Yes,750000,6,0,Yes,No
+72,28,Private Sector/Self Employed,Yes,800000,6,1,Yes,No
+73,28,Private Sector/Self Employed,Yes,750000,7,0,Yes,No
+74,28,Private Sector/Self Employed,Yes,700000,4,1,No,No
+75,34,Private Sector/Self Employed,Yes,1300000,5,0,No,No
+76,29,Private Sector/Self Employed,Yes,1200000,3,0,No,No
+77,31,Government Sector,No,400000,4,0,No,No
+78,31,Government Sector,Yes,1300000,3,0,No,Yes
+79,31,Government Sector,No,400000,5,1,No,No
+80,26,Private Sector/Self Employed,Yes,1300000,4,1,No,No
+81,25,Private Sector/Self Employed,No,1150000,8,0,No,No
+82,28,Private Sector/Self Employed,Yes,1250000,4,1,No,No
+83,34,Private Sector/Self Employed,No,950000,4,0,Yes,No
+84,32,Government Sector,Yes,350000,6,1,No,No
+85,25,Private Sector/Self Employed,No,1700000,4,0,Yes,No
+86,32,Government Sector,Yes,900000,4,0,No,No
+87,28,Government Sector,Yes,300000,6,0,No,No
+88,34,Private Sector/Self Employed,Yes,1050000,5,1,No,No
+89,28,Government Sector,Yes,300000,8,0,No,No
+90,27,Government Sector,Yes,1050000,3,0,No,No
+91,28,Government Sector,Yes,300000,4,1,No,No
+92,28,Private Sector/Self Employed,Yes,1150000,5,0,No,No
+93,33,Government Sector,Yes,700000,7,0,Yes,No
+94,34,Private Sector/Self Employed,Yes,1300000,4,0,No,No
+95,26,Private Sector/Self Employed,Yes,1400000,5,0,No,Yes
+96,28,Private Sector/Self Employed,Yes,700000,4,0,No,No
+97,29,Private Sector/Self Employed,Yes,350000,7,0,No,No
+98,29,Private Sector/Self Employed,Yes,1100000,6,0,No,No
+99,29,Government Sector,Yes,600000,3,0,No,No
+100,28,Private Sector/Self Employed,Yes,1300000,6,1,No,No
+101,33,Private Sector/Self Employed,Yes,1500000,3,1,Yes,Yes
+102,29,Private Sector/Self Employed,Yes,500000,3,1,No,No
+103,26,Private Sector/Self Employed,Yes,1400000,5,0,No,Yes
+104,28,Private Sector/Self Employed,Yes,1150000,3,0,No,No
+105,28,Private Sector/Self Employed,Yes,750000,3,0,No,No
+106,34,Private Sector/Self Employed,Yes,1300000,3,0,No,No
+107,34,Private Sector/Self Employed,Yes,850000,3,1,No,Yes
+108,26,Private Sector/Self Employed,Yes,1300000,4,0,No,No
+109,25,Private Sector/Self Employed,Yes,1700000,3,0,Yes,No
+110,31,Government Sector,Yes,400000,5,0,No,No
+111,28,Private Sector/Self Employed,Yes,800000,5,0,No,No
+112,30,Private Sector/Self Employed,No,800000,4,0,No,No
+113,29,Private Sector/Self Employed,Yes,900000,4,0,Yes,No
+114,29,Private Sector/Self Employed,Yes,500000,5,0,No,No
+115,29,Private Sector/Self Employed,Yes,900000,4,0,No,No
+116,28,Private Sector/Self Employed,Yes,1150000,5,0,No,No
+117,31,Government Sector,Yes,400000,5,0,No,No
+118,31,Government Sector,Yes,1500000,4,1,Yes,Yes
+119,31,Private Sector/Self Employed,Yes,500000,4,0,No,No
+120,28,Private Sector/Self Employed,Yes,800000,3,1,No,No
+121,26,Private Sector/Self Employed,Yes,1400000,6,0,No,Yes
+122,32,Government Sector,Yes,800000,6,1,No,No
+123,27,Government Sector,Yes,850000,3,0,No,No
+124,32,Government Sector,Yes,350000,4,1,No,No
+125,29,Private Sector/Self Employed,Yes,500000,3,1,No,No
+126,32,Government Sector,Yes,800000,5,0,Yes,No
+127,27,Government Sector,Yes,750000,5,0,No,No
+128,31,Private Sector/Self Employed,Yes,1350000,8,0,No,Yes
+129,29,Private Sector/Self Employed,Yes,1050000,6,0,No,No
+130,28,Private Sector/Self Employed,Yes,800000,4,0,No,No
+131,28,Private Sector/Self Employed,Yes,750000,4,0,No,No
+132,28,Private Sector/Self Employed,Yes,1100000,4,0,No,No
+133,25,Private Sector/Self Employed,Yes,1750000,4,0,No,Yes
+134,28,Private Sector/Self Employed,Yes,600000,5,0,Yes,No
+135,28,Private Sector/Self Employed,Yes,800000,6,0,No,Yes
+136,29,Private Sector/Self Employed,Yes,500000,6,0,No,No
+137,29,Private Sector/Self Employed,Yes,600000,4,1,Yes,No
+138,28,Private Sector/Self Employed,Yes,1150000,4,0,No,No
+139,35,Private Sector/Self Employed,No,800000,7,1,No,No
+140,28,Private Sector/Self Employed,Yes,550000,4,1,No,No
+141,25,Private Sector/Self Employed,Yes,1400000,3,0,No,Yes
+142,32,Government Sector,Yes,350000,9,1,No,No
+143,26,Private Sector/Self Employed,Yes,1300000,4,0,No,No
+144,31,Private Sector/Self Employed,Yes,1250000,4,0,No,No
+145,28,Private Sector/Self Employed,Yes,1150000,6,0,No,No
+146,30,Private Sector/Self Employed,No,750000,3,1,No,No
+147,31,Government Sector,No,400000,4,1,No,No
+148,25,Private Sector/Self Employed,Yes,1400000,4,0,No,Yes
+149,28,Private Sector/Self Employed,Yes,800000,5,1,No,No
+150,28,Private Sector/Self Employed,Yes,650000,2,1,No,No
+151,29,Private Sector/Self Employed,Yes,1200000,7,0,No,No
+152,28,Private Sector/Self Employed,Yes,1200000,5,0,Yes,No
+153,25,Private Sector/Self Employed,No,600000,5,0,Yes,No
+154,28,Private Sector/Self Employed,Yes,700000,4,0,Yes,No
+155,34,Private Sector/Self Employed,Yes,1300000,6,0,No,No
+156,28,Private Sector/Self Employed,Yes,900000,4,0,Yes,No
+157,28,Private Sector/Self Employed,Yes,600000,3,1,No,No
+158,31,Private Sector/Self Employed,Yes,1250000,6,0,Yes,No
+159,27,Government Sector,Yes,900000,7,1,No,No
+160,31,Government Sector,Yes,1200000,5,1,No,No
+161,34,Private Sector/Self Employed,No,1400000,3,1,No,Yes
+162,34,Private Sector/Self Employed,Yes,500000,7,0,No,No
+163,32,Government Sector,Yes,350000,5,0,No,No
+164,28,Government Sector,Yes,300000,6,0,No,No
+165,33,Government Sector,Yes,1000000,4,0,No,No
+166,28,Private Sector/Self Employed,Yes,800000,7,0,No,No
+167,31,Government Sector,Yes,400000,3,0,No,No
+168,27,Government Sector,Yes,850000,7,1,No,No
+169,25,Private Sector/Self Employed,No,600000,6,0,No,No
+170,31,Private Sector/Self Employed,Yes,1350000,6,1,No,Yes
+171,28,Private Sector/Self Employed,Yes,900000,7,0,No,No
+172,27,Private Sector/Self Employed,No,600000,8,0,No,No
+173,26,Private Sector/Self Employed,Yes,450000,5,1,No,No
+174,34,Private Sector/Self Employed,Yes,700000,6,0,Yes,No
+175,30,Private Sector/Self Employed,No,800000,3,0,No,No
+176,34,Private Sector/Self Employed,Yes,1050000,6,0,No,No
+177,28,Private Sector/Self Employed,Yes,1250000,5,0,No,No
+178,32,Government Sector,Yes,350000,6,0,No,No
+179,26,Private Sector/Self Employed,Yes,1250000,4,0,No,No
+180,28,Private Sector/Self Employed,Yes,750000,6,0,Yes,No
+181,26,Private Sector/Self Employed,Yes,1300000,3,0,No,No
+182,35,Private Sector/Self Employed,No,800000,3,0,Yes,No
+183,25,Private Sector/Self Employed,No,1700000,3,1,Yes,No
+184,25,Government Sector,Yes,750000,3,0,No,No
+185,28,Government Sector,Yes,300000,4,0,No,No
+186,28,Private Sector/Self Employed,Yes,500000,9,0,No,No
+187,28,Private Sector/Self Employed,Yes,650000,9,0,No,No
+188,26,Government Sector,Yes,500000,4,0,No,No
+189,26,Private Sector/Self Employed,Yes,1400000,7,1,No,Yes
+190,27,Government Sector,Yes,900000,5,0,No,No
+191,30,Private Sector/Self Employed,No,650000,3,0,No,Yes
+192,28,Private Sector/Self Employed,Yes,800000,4,1,No,Yes
+193,34,Private Sector/Self Employed,No,1300000,5,1,No,No
+194,33,Government Sector,Yes,1100000,5,0,No,No
+195,25,Private Sector/Self Employed,Yes,1400000,5,0,Yes,Yes
+196,34,Private Sector/Self Employed,Yes,1000000,7,0,No,No
+197,29,Private Sector/Self Employed,Yes,1150000,5,1,Yes,No
+198,25,Private Sector/Self Employed,No,1350000,4,0,No,Yes
